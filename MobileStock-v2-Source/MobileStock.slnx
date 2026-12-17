@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MobileStock/MobileStock.csproj" />
+  <Project Path="Tests/Tests.csproj" />
+</Solution>
