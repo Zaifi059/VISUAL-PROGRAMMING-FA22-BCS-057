@@ -17,6 +17,14 @@ MobileStock manages phones and accessories by product variant. Each SKU identifi
 
 Extract the entire Windows ZIP to a writable folder. Open MobileStock.exe in the extracted folder. Keep the accompanying files together. The runtime and native SQLite library are included. No server or separate SDK is needed to run the published app.
 
+## SCREENSHOTS
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/fc910e9f-8c07-4c3a-a12d-1252017e4b49" />
+<img width="217" height="1037" alt="image" src="https://github.com/user-attachments/assets/1f2339ca-000f-448f-81f1-d03b40151d15" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/9d65ec86-dd77-4832-a6da-cb64a6dd188f" />
+<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/53d117fd-df84-415a-8aa8-737ceeaa9a6c" />
+<img width="1599" height="1046" alt="image" src="https://github.com/user-attachments/assets/7505d818-c627-423e-8278-438525c05a3e" />
+<img width="474" height="282" alt="image" src="https://github.com/user-attachments/assets/c807dc7b-0525-4407-99f7-3e4dbf940841" />
+
 ## Demonstration
 
 1. Before recording sales, open Inventory. On an empty database choose Load demo. This inserts six fictional listings in one transaction. Expect 6 products, 40 units, 2 low and 1 sold out. Prices are illustrative.
